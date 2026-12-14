@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "prompt": "帮我生成今天的AI早报",
+    "expected": "进入早报工作流AI模式：Step1搜索3-5轮+aihot→Step2交叉验证+信息分级→Step3去重→Step4格式化8条30-40字+emoji→Step5保存MD+推送IMA"
+  },
+  {
+    "id": 2,
+    "prompt": "Intel裁员这件事我想深入了解，出个长文",
+    "expected": "进入深度追踪工作流：Step1理解输入→Step2多源搜索→Step3爆点挖掘3-5话题→Step4并行深入→Step5写1500字长文→Step6事实核查"
+  },
+  {
+    "id": 3,
+    "prompt": "帮我看看人形机器人行业的情况",
+    "expected": "进入行业速览工作流：Step1行业定义→Step2 AkShare数据采集+在线补充→Step3搜索行业动态→Step4输出5板块速报(市场/产业链/竞争/估值/趋势)"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "test_prompts": [
+    {
+      "id": 1,
+      "prompt": "帮我整理今天的工作邮箱，分类归纳未读邮件，提取待办事项",
+      "expected_wf": "WF(邮箱整理)",
+      "expected_output": "六板块日报(待办+待回复+重点关注+知识沉淀+草稿+日程)",
+      "covers": ["邮件分类", "待办提取", "日报生成"]
+    },
+    {
+      "id": 2,
+      "prompt": "这周是周一，帮我整理邮箱并生成本周工作周报",
+      "expected_wf": "WF(周报生成)",
+      "expected_output": "Word周报DOCX + 六板块日报",
+      "covers": ["周报生成", "DOCX输出", "本周首个工作日"]
+    },
+    {
+      "id": 3,
+      "prompt": "邮箱里收到一封员工投诉邮件，帮我识别并标记联动ER官",
+      "expected_wf": "WF(ER联动)",
+      "expected_output": "ER联动标记 + handshake JSON(type=mail_alert)",
+      "covers": ["ER联动", "投诉识别", "handshake输出"]
+    },
+    {
+      "id": 4,
+      "prompt": "邮箱整理失败，浏览器登录超时，帮我执行降级方案",
+      "expected_wf": "WF(失败降级)",
+      "expected_output": "降级报告 + 手动操作指引",
+      "covers": ["失败处理", "降级方案", "浏览器超时"]
+    },
+    {
+      "id": 5,
+      "prompt": "帮我调整邮箱整理规则，新增薪酬相关邮件的关键词匹配",
+      "expected_wf": "WF(规则更新)",
+      "expected_output": "更新后的hr_mail_rules.txt + 规则验证",
+      "covers": ["规则更新", "关键词配置", "规则验证"]
+    }
+  ]
+}

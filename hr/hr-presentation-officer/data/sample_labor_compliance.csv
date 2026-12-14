@@ -1,0 +1,8 @@
+department,employee_count,contract_signed_rate,social_security_rate,overtime_hours,annual_leave_used_rate,dispute_cases,safety_incidents,payroll_ontime_rate
+技术研发部,128,98,99,42,73,1,0,100
+产品设计部,42,100,100,28,76,0,0,100
+市场营销部,46,97,98,36,69,1,0,99
+销售业务部,74,96,97,48,61,2,0,98
+运营客服部,58,95,96,44,58,2,1,98
+职能支持部,33,100,100,22,81,0,0,100
+高管办公室,10,100,100,18,85,0,0,100

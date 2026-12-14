@@ -1,0 +1,8 @@
+department,before_layers,after_layers,before_positions,after_positions,affected_employees,manager_spans,estimated_efficiency_gain,implementation_risk
+技术研发部,5,4,42,38,56,9,12,38
+产品设计部,4,4,16,15,14,7,8,24
+市场营销部,4,3,18,16,21,8,15,41
+销售业务部,5,4,26,24,33,11,14,36
+运营客服部,4,3,21,18,27,10,13,44
+职能支持部,4,4,14,14,9,6,5,18
+高管办公室,3,3,5,5,3,4,4,12

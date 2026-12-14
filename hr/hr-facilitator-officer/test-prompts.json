@@ -1,0 +1,39 @@
+{
+  "test_prompts": [
+    {
+      "id": 1,
+      "prompt": "培训课堂中学员沉默不参与讨论，帮我用引导技术激发参与度",
+      "expected_wf": "WF1",
+      "expected_output": "ORID结构化问题单 + 互动设计方案",
+      "covers": ["课堂引导", "ORID", "参与激发"]
+    },
+    {
+      "id": 2,
+      "prompt": "团队战略研讨会需要设计场域和流程，确保共识达成而非各说各话",
+      "expected_wf": "WF3",
+      "expected_output": "场域设计方案 + 交互学习流程 + 共识收敛工具",
+      "covers": ["场域引导", "交互学习", "共识达成"]
+    },
+    {
+      "id": 3,
+      "prompt": "绩效面谈中主管不知如何引导下属反思，帮我提供引导式对话工具",
+      "expected_wf": "WF2",
+      "expected_output": "教练对话引导清单 + ORID反思问题集",
+      "covers": ["教练引导", "ORID", "绩效反思"]
+    },
+    {
+      "id": 4,
+      "prompt": "跨部门协作项目推进受阻，需要用引导技术化解冲突并推动共识",
+      "expected_wf": "WF4",
+      "expected_output": "团队引导方案 + 冲突化解流程 + 协作承诺卡",
+      "covers": ["团队引导", "冲突化解", "协作推进"]
+    },
+    {
+      "id": 5,
+      "prompt": "内训师课堂需要引导工具包，帮我选配ICOP四阶段活动和摩卡活动索引",
+      "expected_wf": "WF1",
+      "expected_output": "ICOP活动选配表 + 摩卡活动索引 + 课堂节奏卡",
+      "covers": ["ICOP", "摩卡活动", "课堂节奏"]
+    }
+  ]
+}

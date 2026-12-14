@@ -1,0 +1,8 @@
+department,due_count,approved_count,extended_count,rejected_count,probation_attrition,avg_probation_days,one_year_retention,evaluation_score
+技术研发部,22,16,3,1,2,92,81,84
+产品设计部,8,7,1,0,0,89,88,86
+市场营销部,10,6,2,1,1,93,72,75
+销售业务部,14,10,2,1,1,90,76,79
+运营客服部,12,7,3,1,1,94,68,72
+职能支持部,6,5,1,0,0,88,91,87
+高管办公室,2,2,0,0,0,90,100,92

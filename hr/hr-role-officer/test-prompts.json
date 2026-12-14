@@ -1,0 +1,74 @@
+{
+  "test_prompts": [
+    {
+      "id": 1,
+      "prompt": "帮我初始化HR数字孪生，我是集团人力COE，分管OD、TD、C&B、绩效管理、领导力发展、HR数字化",
+      "expected_wf": "WF1(WF5步)",
+      "expected_output": "9个配置文件(USER.md/MEMORY.md/knowledge_base.md/rulers.txt+5条cron规则)",
+      "covers": ["身份初始化", "配置生成", "cron注册"]
+    },
+    {
+      "id": 2,
+      "prompt": "我需要更新HR角色配置，新增代管员工关系模块，帮我修改相关配置文件",
+      "expected_wf": "WF(配置更新)",
+      "expected_output": "更新后的USER.md + MEMORY.md + rulers.txt",
+      "covers": ["配置更新", "新增模块", "联动刷新"]
+    },
+    {
+      "id": 3,
+      "prompt": "检查我的HR数字孪生初始化状态是否完整，确认9个文件都已就位",
+      "expected_wf": "CP3验证",
+      "expected_output": "完整性验证报告 + 缺失文件修复清单",
+      "covers": ["完整性检查", "文件验证", "修复流程"]
+    },
+    {
+      "id": 4,
+      "prompt": "帮我配置工作日9点的邮箱整理定时任务规则",
+      "expected_wf": "Step3规则生成",
+      "expected_output": "hr_mail_rules.txt + cron注册确认",
+      "covers": ["cron规则", "邮件整理", "定时任务"]
+    },
+    {
+      "id": 5,
+      "prompt": "初始化完成后如何与HR运营官衔接？我的身份上下文如何被其他HR官使用",
+      "expected_wf": "init_complete handshake",
+      "expected_output": "handshake JSON输出 + 运营官调度衔接说明",
+      "covers": ["handshake协议", "运营官衔接", "身份传递"]
+    },
+    {
+      "id": 6,
+      "prompt": "我是CTO，帮我初始化HR数字孪生",
+      "expected_wf": "Step1非HR岗位校验",
+      "expected_output": "提示非HR岗位，确认是否继续",
+      "covers": ["适用边界", "非HR校验", "误触发防护"]
+    },
+    {
+      "id": 7,
+      "prompt": "设置HR助手",
+      "expected_wf": "触发识别→Step1",
+      "expected_output": "识别为HR角色官触发词，进入信息收集",
+      "covers": ["触发词覆盖", "模糊匹配"]
+    },
+    {
+      "id": 8,
+      "prompt": "模板文件找不到了，能帮我生成配置文件吗",
+      "expected_wf": "内联模板Fallback",
+      "expected_output": "使用SKILL.md内联模板生成最简配置文件",
+      "covers": ["内联模板", "Fallback", "可靠性"]
+    },
+    {
+      "id": 9,
+      "prompt": "我的电脑是Mac，能用这个工具吗",
+      "expected_wf": "适用范围回答",
+      "expected_output": "说明当前仅支持Windows路径，Mac需手动调整路径",
+      "covers": ["适用边界", "平台限制", "FAQ"]
+    },
+    {
+      "id": 10,
+      "prompt": "初始化到一半不小心取消了怎么办",
+      "expected_wf": "续接流程说明",
+      "expected_output": "说明进度保存在_init_progress.json，下次触发自动续接",
+      "covers": ["中断恢复", "FAQ", "可靠性"]
+    }
+  ]
+}
