@@ -4,12 +4,19 @@ AI 数字孪生「官」系列技能集，包含 HR 官（29 个）与财务官�
 
 > 本仓库为公开发布版本，所有真实公司名、域名、邮箱、花名及本地路径均已替换为模拟值（如 `【模拟公司】`、`example.com`、`demo`）。技能逻辑与方法论不受影响；如需在企业内部使用，请在本地将占位符替换回贵司实际配置。
 
+## 关注公众号
+
+扫码关注作者公众号，获取技能更新、方法论文章与落地案例：
+
+<img src="assets/wechat-qrcode.jpg" width="180" alt="公众号二维码">
+
 ## 目录结构
 
 | 目录 | 内容 | 数量 |
 |------|------|------|
 | `hr/` | HR 官技能体系（招聘、培训、绩效、薪酬、员工关系、组织发展等） | 29 个 Skill |
 | `finance/` | 财务官技能体系（核算、预算、资金、成本、税务、内控审计、经营分析等） | 20 个 Skill + 框架文档 |
+| `assets/` | 公众号二维码 | 1 张图片 |
 
 每个 Skill 目录以 `SKILL.md` 为入口，可选携带 `references/`、`scripts/`、`assets/`、`test-prompts.json`。
 
@@ -35,7 +42,7 @@ cp -r finance/fin-budget-officer ~/.workbuddy/skills/
 ## 体系文档
 
 - HR 官：见各 Skill 的 `SKILL.md` 与 `references/`
-- 财务官：`finance/财务官Skill体系框架_v1.0.md`（3 层架构、18 官设计、知识库映射）、`finance/README.md`（20 官清单与 Darwin 评分）
+- 财务官：`finance/财务官Skill体系框架_v1.0.md`（3 层架构、18 官设计、知识库映射）、`finance/README.md`（20 官清单）
 
 ## 许可
 
