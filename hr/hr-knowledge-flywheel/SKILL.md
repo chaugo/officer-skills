@@ -10,7 +10,7 @@ name_cn: HR知识飞轮
 description_cn: >-
   以HR读书清单为数据源，每轮精读一本书，产出深度读书笔记+一书一课PPT+wiki图谱卡片，并自动发现知识盲区、
   生成拓展待读清单，让知识体系持续转动。
-create_source: "@一石兴潮的公众号"
+create_source: "@HR数字孪生的公众号"
 AIGC:
   ContentProducer: '001191110102MAD55U9H0F10002'
   ContentPropagator: '001191110102MAD55U9H0F10002'

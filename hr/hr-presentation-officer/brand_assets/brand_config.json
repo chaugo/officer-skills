@@ -1,9 +1,9 @@
 {
   "label": "数字孪生作者定制风格",
-  "brand_name": "一石兴潮 | HR × AI实践",
+  "brand_name": "AI数字孪生 | HR × AI实践",
   "brand_tagline": "用专业方法+AI执行重新定义人力资源",
-  "footer_text": "一石兴潮 | HR × AI实践   用专业方法+AI执行重新定义人力资源",
-  "kicker": "YISHI HR AI REPORT",
+  "footer_text": "AI数字孪生 | HR × AI实践   用专业方法+AI执行重新定义人力资源",
+  "kicker": "HR AI REPORT",
   "subtitle": "AI驱动的人力经营分析与管理决策支持",
   "meta_label": "Brand Custom Delivery",
   "closing_title": "品牌版管理建议",
@@ -17,8 +17,8 @@
   "text": "#243040",
   "subtext": "#697480",
   "border": "#CEDCE8",
-  "logo_path": "examples/hr-report-suite/brand_assets/logo_system_standard.png",
-  "logo_dark_path": "examples/hr-report-suite/brand_assets/logo_system_dark.png",
-  "logo_light_path": "examples/hr-report-suite/brand_assets/logo_system_standard.png",
-  "icon_path": "examples/hr-report-suite/brand_assets/logo_icon.png"
+  "logo_path": "",
+  "logo_dark_path": "",
+  "logo_light_path": "",
+  "icon_path": ""
 }

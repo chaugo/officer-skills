@@ -270,7 +270,7 @@ python <skill-path>/scripts/generate_monthly_manpower_report.py --data <skill-pa
 | `data/sample_{type}.csv` | 12个场景示例数据 |
 | `data/monthly_manpower_template.xlsx` | 月报Excel模板 |
 | `brand_assets/brand_config.json` | 品牌定制配置 |
-| `brand_assets/logo_*.png` | 品牌Logo(标准/深色/图标) |
+| `brand_assets/brand_config.json` | 品牌Logo路径配置(公开发布版已移除Logo图片，可填自有Logo路径) |
 | `docs/{type}_guide.md` | 12个场景详细指南 |
 | `template/README.md` | 模板使用说明 |
 | `main.py` | 统一入口脚本：`python main.py <场景名>` 一键生成PPT |
